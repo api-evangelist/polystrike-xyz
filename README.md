@@ -130,12 +130,13 @@ Spectral rulesets for the provider's contracts.
 
 - [Polystrike API Rules](https://apis.io/rules/polystrike-xyz/polystrike-xyz-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Polystrike Authentication](https://apis.io/security/polystrike-xyz/polystrike-xyz-authentication/)
 - [Polystrike Domain Security](https://apis.io/security/polystrike-xyz/polystrike-xyz-domain-security/)
+- [Polystrike Vulnerability Disclosure](https://apis.io/security/polystrike-xyz/polystrike-xyz-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
@@ -166,6 +167,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://polystrike.xyz/#pricing)
 - [Sign up](https://polystrike.xyz/#get-key)
 - [Blog](https://polystrike.xyz/research)
+- [Terms of service](https://polystrike.xyz/terms)
+- [Privacy policy](https://polystrike.xyz/privacy)
 - [Status](https://polystrike.xyz/status)
 
 ## API Evangelist rating
