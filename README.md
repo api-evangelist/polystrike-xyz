@@ -72,14 +72,16 @@ Polystrike records the Polymarket post-count markets for Elon Musk and Ted Cruz 
 
 Everything profiled for Polystrike is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/polystrike-xyz/](https://apis.io/providers/polystrike-xyz/)** — or go straight to one of the APIs or properties below.
 
-### APIs (6)
+### APIs (8)
 
-- [Polystrike Bulk API](https://apis.io/apis/polystrike-xyz/polystrike-xyz-bulk-api/) — Lists and downloads Parquet files of counter, price and order-book snapshots. Files older than 30 days and the archive manifest are open; the full archive…
 - [Polystrike History API](https://apis.io/apis/polystrike-xyz/polystrike-xyz-history-api/) — Returns counter snapshots, bucket prices, order books and every captured post for an account, with deleted posts and the counted verdict, paged by cursor.
 - [Polystrike Metadata API](https://apis.io/apis/polystrike-xyz/polystrike-xyz-metadata-api/) — Returns the live counters and the gaps between them for each open market window, and recent posts marked as counted or not counted.
 - [Polystrike Performance API](https://apis.io/apis/polystrike-xyz/polystrike-xyz-performance-api/) — Returns the error record of past settled Elon Musk events by horizon, with the resolved range and observed count for each event.
 - [Polystrike Bucket Prices API](https://apis.io/apis/polystrike-xyz/polystrike-xyz-predictions-api/) — Returns the counters, posting pace and Polymarket price of each bucket for the open windows, under the /prediction path. It carries no forecasts.
 - [Polystrike System API](https://apis.io/apis/polystrike-xyz/polystrike-xyz-system-api/) — Checks API health, issues trial keys, claims a Data key from a USDC payment and takes waitlist requests.
+- [Polystrike Account API](https://apis.io/apis/polystrike-xyz/polystrike-xyz-account-api/) — The account API from Polystrike, for account.
+- [Polystrike Bulk API](https://apis.io/apis/polystrike-xyz/polystrike-xyz-bulk-api/) — The bulk API from Polystrike, for bulk.
+- [Polystrike Usage API](https://apis.io/apis/polystrike-xyz/polystrike-xyz-usage-api/) — The usage API from Polystrike, for usage.
 
 ### Published properties
 
@@ -103,10 +105,11 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Polystrike Agentic Access](https://apis.io/agentic-access/polystrike-xyz/polystrike-xyz-agentic-access/)
 
-#### JSON Schema (4)
+#### JSON Schema (5)
 
 The data models the API reads and writes.
 
+- [Approval](https://apis.io/schemas/polystrike-xyz/polystrike-xyz-approval/)
 - [KeyClaimRequest](https://apis.io/schemas/polystrike-xyz/polystrike-xyz-key-claim-request/)
 - [KeyPaymentIntent](https://apis.io/schemas/polystrike-xyz/polystrike-xyz-key-payment-intent/)
 - [KeyTrialRequest](https://apis.io/schemas/polystrike-xyz/polystrike-xyz-key-trial-request/)
